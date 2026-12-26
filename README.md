@@ -19,6 +19,7 @@ I build OpenGrid, a non-custodial automated trading platform. On Solana, OpenGri
 | [jup-perps-pnl](https://github.com/aidenrichtwitter-glitch/jup-perps-pnl) | Unofficial read-only Jupiter Perpetuals PnL checker ([live](https://aidenrichtwitter-glitch.github.io/jup-perps-pnl/)) |
 | [solgridbot](https://github.com/aidenrichtwitter-glitch/solgridbot) | Early 2025 Solana grid bot prototype that evolved into OpenGrid |
 | [opengrid-docs](https://github.com/aidenrichtwitter-glitch/opengrid-docs) | Source for [docs.opengrid.us](https://docs.opengrid.us/), including calculators and agent-readable facts |
+| [awesome-solana-trading-bots](https://github.com/aidenrichtwitter-glitch/awesome-solana-trading-bots) | Curated list of Solana trading bots, grid and DCA engines, paper trading simulators, MCP servers, and SDKs |
 | [mm-watcher](https://github.com/aidenrichtwitter-glitch/mm-watcher) | Market-maker wallet watcher that sends Telegram alerts on scheduled GitHub Actions |
 
 ## Connect an AI agent
