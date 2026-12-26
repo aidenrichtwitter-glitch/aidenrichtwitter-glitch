@@ -13,6 +13,7 @@ I build OpenGrid, a non-custodial automated trading platform. On Solana, OpenGri
 | --- | --- |
 | [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) | Free Solana paper trading for AI agents over MCP: paper grid bot and Jupiter Perps devnet paper leverage, with Cursor, Claude Desktop and VS Code configs |
 | [solana-jupiter-grid-bot](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot) | Paper-by-default Solana Jupiter grid trading bot starter with an offline grid spacing, break-even and fee calculator |
+| [solana-volume-bot-mcp](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp) | Non-custodial Solana Volume Bot starter with an offline atomic-cycle cost, DEX fee, priority fee and net budget simulator, plus read-only MCP status examples |
 | [jupiter-perps-paper-trading](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading) | Free Solana devnet paper leverage toolkit with an offline liquidation, margin, borrow-rate and PnL calculator |
 | [lattice](https://github.com/aidenrichtwitter-glitch/lattice) | Adjustable SOL hourly leverage-grid desk. Simulator only |
 | [jup-perps-pnl](https://github.com/aidenrichtwitter-glitch/jup-perps-pnl) | Unofficial read-only Jupiter Perpetuals PnL checker ([live](https://aidenrichtwitter-glitch.github.io/jup-perps-pnl/)) |
