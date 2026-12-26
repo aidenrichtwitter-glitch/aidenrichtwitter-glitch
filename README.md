@@ -34,6 +34,25 @@ curl -sS -X POST https://mcp.opengrid.us/mcp \
 - MCP quickstart: https://docs.opengrid.us/mcp-quickstart.html
 - Agent llms.txt: https://opengrid.us/llms.txt
 
+## Packages
+
+OpenGrid publishes two official packages for the hosted MCP server at `https://mcp.opengrid.us/mcp` (52 MCP tools: 3 keyless, 49 require `X-API-Key`). Neither package holds private keys; signing stays in the user's own AWS Policy Signer.
+
+[![npm opengrid-mcp](https://img.shields.io/npm/v/opengrid-mcp?label=npm%20opengrid-mcp&color=cb3837)](https://www.npmjs.com/package/opengrid-mcp)
+[![PyPI opengrid-sdk](https://img.shields.io/pypi/v/opengrid-sdk?label=PyPI%20opengrid-sdk&color=3775a9)](https://pypi.org/project/opengrid-sdk/)
+
+| Package | Registry | Install / run | What it is |
+| --- | --- | --- | --- |
+| [opengrid-mcp](https://www.npmjs.com/package/opengrid-mcp) | npm | `npx -y opengrid-mcp` | stdio-to-Streamable-HTTP bridge for MCP clients that launch local processes (Claude Desktop, Windsurf), plus a JavaScript client for Node.js 18+ |
+| [opengrid-sdk](https://pypi.org/project/opengrid-sdk/) | PyPI | `pip install opengrid-sdk` | zero-dependency Python client (Python 3.9+) for OpenGrid's public HTTP endpoints and MCP server |
+
+```bash
+npx -y opengrid-mcp --check   # keyless connectivity check, prints the tool count
+pip install opengrid-sdk
+```
+
+Setup details: [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html#packages).
+
 ## Free paper trading
 
 - Free Solana paper trading grid bots: https://opengrid.us/paper-trading
