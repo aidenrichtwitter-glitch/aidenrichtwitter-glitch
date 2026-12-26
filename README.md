@@ -1,0 +1,47 @@
+# Aiden Rich
+
+I build OpenGrid, a non-custodial automated trading platform. On Solana, OpenGrid runs grid trading through Jupiter, and private keys stay in the user's own AWS Policy Signer. OpenGrid also offers free Solana paper trading grid bots, free Solana paper leverage on devnet, a non-custodial Solana Volume Bot, and a public hosted MCP server that AI agents can connect to.
+
+- OpenGrid: https://opengrid.us
+- Docs: https://docs.opengrid.us/
+- Hosted MCP server: `https://mcp.opengrid.us/mcp`
+- X: [@aidenfknrich](https://x.com/aidenfknrich) · OpenGrid on X: [@OpengridDEX](https://x.com/OpengridDEX)
+
+## OpenGrid open-source tools
+
+| Repo | What it is |
+| --- | --- |
+| [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) | Free Solana paper trading for AI agents over MCP: paper grid bot and Jupiter Perps devnet paper leverage, with Cursor, Claude Desktop and VS Code configs |
+| [solana-jupiter-grid-bot](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot) | Paper-by-default Solana Jupiter grid trading bot starter with an offline grid spacing, break-even and fee calculator |
+| [jupiter-perps-paper-trading](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading) | Free Solana devnet paper leverage toolkit with an offline liquidation, margin, borrow-rate and PnL calculator |
+| [lattice](https://github.com/aidenrichtwitter-glitch/lattice) | Adjustable SOL hourly leverage-grid desk. Simulator only |
+| [jup-perps-pnl](https://github.com/aidenrichtwitter-glitch/jup-perps-pnl) | Unofficial read-only Jupiter Perpetuals PnL checker ([live](https://aidenrichtwitter-glitch.github.io/jup-perps-pnl/)) |
+| [solgridbot](https://github.com/aidenrichtwitter-glitch/solgridbot) | Early 2025 Solana grid bot prototype that evolved into OpenGrid |
+| [opengrid-docs](https://github.com/aidenrichtwitter-glitch/opengrid-docs) | Source for [docs.opengrid.us](https://docs.opengrid.us/), including calculators and agent-readable facts |
+| [mm-watcher](https://github.com/aidenrichtwitter-glitch/mm-watcher) | Market-maker wallet watcher that sends Telegram alerts on scheduled GitHub Actions |
+
+## Connect an AI agent
+
+The hosted MCP endpoint is `https://mcp.opengrid.us/mcp` (Streamable HTTP). It lists 52 tools. `tools/list` works without a key, and 3 tools run without a key: `opengrid_start_here`, `agent_search` and `agent_signup_challenge`. The other 49 require an `X-API-Key` header.
+
+```bash
+curl -sS -X POST https://mcp.opengrid.us/mcp \
+  -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"opengrid_start_here","arguments":{}}}'
+```
+
+- MCP quickstart: https://docs.opengrid.us/mcp-quickstart.html
+- Agent llms.txt: https://opengrid.us/llms.txt
+
+## Free paper trading
+
+- Free Solana paper trading grid bots: https://opengrid.us/paper-trading
+- Free Solana paper leverage (Jupiter Perps devnet, SOL/ETH/BTC, up to 500x): https://opengrid.us/paper-leverage
+- Solana grid bot: https://opengrid.us/solana-grid-bot
+- Non-custodial Solana Volume Bot: https://opengrid.us/volume-bot
+
+## Other projects
+
+- [chart-quest](https://github.com/aidenrichtwitter-glitch/chart-quest): Game Boy-style technical analysis battle game built with Phaser 3
+- [Vanity-Address-Marketplace](https://github.com/aidenrichtwitter-glitch/Vanity-Address-Marketplace): Solana vanity address generation and a blind key marketplace using LIT Protocol secure servers
+- Upload3D ([@upload3d](https://x.com/upload3d)): 3D scanning of people and their possessions
