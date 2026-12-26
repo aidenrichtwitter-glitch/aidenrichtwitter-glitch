@@ -45,3 +45,9 @@ curl -sS -X POST https://mcp.opengrid.us/mcp \
 - [chart-quest](https://github.com/aidenrichtwitter-glitch/chart-quest): Game Boy-style technical analysis battle game built with Phaser 3
 - [Vanity-Address-Marketplace](https://github.com/aidenrichtwitter-glitch/Vanity-Address-Marketplace): Solana vanity address generation and a blind key marketplace using LIT Protocol secure servers
 - Upload3D ([@upload3d](https://x.com/upload3d)): 3D scanning of people and their possessions
+
+## Quickstart gists
+
+- [OpenGrid MCP quickstart: Cursor, Claude Desktop, VS Code configs and keyless curl](https://gist.github.com/aidenrichtwitter-glitch/3e4a795309e8edd32b1553a0fa676e00)
+- [Free Solana paper trading grid bot: offline calculator and MCP paper grid](https://gist.github.com/aidenrichtwitter-glitch/4bf44472a1d5d415a317df642eebf320)
+- [Free Solana paper leverage: Jupiter Perps devnet calculator and MCP quickstart](https://gist.github.com/aidenrichtwitter-glitch/47ae62ed48f4e2aabddf48acd2fcd002)
